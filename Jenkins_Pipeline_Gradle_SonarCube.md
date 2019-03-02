@@ -1,0 +1,1 @@
+https://www.evoketechnologies.com/blog/sonarqube-integration-jenkins-pipelines/
